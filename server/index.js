@@ -9,7 +9,10 @@ const groupRoutes = require('./routes/groups');
 
 const app = express();
 
-app.use(cors());
+app.use(cors({
+  origin: 'spendsense-ogdjs7i2v-akshara3927s-projects.vercel.app',
+  credentials: true
+}));
 app.use(express.json());
 
 // Routes
